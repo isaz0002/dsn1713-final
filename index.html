@@ -11,6 +11,8 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
+    <link href="hover.css/hover-min.css" rel="stylesheet" media="all">
+
     <link rel="stylesheet" href="css/main.css">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 </head>
@@ -25,19 +27,19 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                <li class="nav-item">
+                <li class="nav-item px-2">
                 <a class="nav-link" href="genres.html">Genres</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item px-2">
                 <a class="nav-link" href="about.html">About Us</a>
                 </li>
-                <li class="nav-item">
+                <li class="nav-item px-2">
                 <a class="nav-link" href="#">Contact</a>
                 </li>
             </ul>
             <form class="d-flex" role="search">
                 <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-                <button class="btn btn-outline-success" type="submit">Search</button>
+                <button class="btn btn-outline-primary" type="submit">Search</button>
             </form>
             </div>
 
@@ -91,6 +93,13 @@
                     src="assets/images/hero-section-background.png" alt="Photo of records in crates"
                 >
                 </div>
+                <div class=" align-items-center carousel-caption bg-light col-md-6 order-md-1 m-auto">
+                <h2 id="patio-title " class="text-dark section-title mb-3">Special Collections</h2>
+                <p class=" text-body-secondary max-text mb-0 pb-3 px-3">
+                We're in the process of getting EVERY record in the shop up on the webstore!!
+                </p>
+                <a href="#" class="hvr-float btn btn-primary">Learn More</a>
+                </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -102,13 +111,6 @@
             </button>
             </div> 
             
-            <div class=" bg-light col-md-6 order-md-1">
-                <h2 id="patio-title" class="text-dark section-title mb-3">Special Collections</h2>
-                <p class="lead text-body-secondary max-text mb-0">
-                We're in the process of getting EVERY record in the shop up on the webstore!!  Keep checking back as more great titles are added daily!!
-                </p>
-                <a href="#" class="btn btn-primary">Learn More</a>
-            </div>
         </section>
         
 
@@ -131,55 +133,130 @@
                     >
             </div>
             <div class="col-md-6 order-md-1 px-5">
-                <h2 id="patio-title" class="section-title mb-3">Newsletter</h2>
+                <h2 id="patio-title" class="section-title mb-3 pt-3">Newsletter</h2>
                 <p class="lead text-body-secondary max-text mb-0">
                 Sign up to our mailing list. Be the first to know about upcoming promotions or new arrivals online and in-store.
                 </p>
                 <form>
                     <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label"><strong>Email address</strong></label>
+                        <label for="exampleInputEmail1" class="form-label pt-2"><strong>Email address</strong></label>
                         <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
                     </div>
                 </form>
-                <a href="#" class="btn btn-primary">Subscribe</a>
+                <a href="#" class="hvr-float btn btn-primary">Subscribe</a>
             </div>
             </div> 
         </div>
         </section>
 
-        <section class="bg-dark py-4 d-flex">
-            <div class=" d-inline-flex gy-5 my-4">
-                <div class="container row mx-2 ">
-                    <div class=" col-12 col-lg-4 card p-3 " style="width: 18rem;">
-                        <img style="border-radius: .5rem;" src="assets/images/album-1-270.webp" class="card-img-top" alt="Colourful album cover">
-                        <div class="card-body">
-                            <h4 class="card-text">Neon Bloom - Euphoria</h4>
-                            <strong>$20.00</strong>
+        <!-- <section class="bg-dark py-4 d-flex">
+            <div class="row row-cols-1 row-cols-md-3 g-4 align-">
+                <div class=" d-inline-flex gy-5 my-4">
+                    <div class=" col container mx-2 ">
+                        <div class=" col-12 col-lg-4 card p-3 " style="width: 18rem;">
+                            <img style="border-radius: .5rem;" src="assets/images/album-1-270.webp" class="card-img-top" alt="Colourful album cover">
+                            <div class="card-body">
+                                <h4 class="card-text">Neon Bloom - Euphoria</h4>
+                                <strong>$20.00</strong>
+                            </div>
                         </div>
                     </div>
-                </div>
-                
-                <div class="container row mx-2">
-                    <div class=" col-12 col-lg-4 card p-3" style="width: 18rem;">
-                        <img style="border-radius: .5rem;" src="assets/images/album-2-270.webp" class="card-img-top" alt="Colourful album cover">
-                        <div class="card-body">
-                            <h4 class="card-text">Coastal Kids - Salt & Sea</h4>
-                            <strong>$50.00</strong>
+                    
+                    <div class="col container  mx-2">
+                        <div class=" col-12 col-lg-4 card p-3" style="width: 18rem;">
+                            <img style="border-radius: .5rem;" src="assets/images/album-2-270.webp" class="card-img-top" alt="Colourful album cover">
+                            <div class="card-body">
+                                <h4 class="card-text">Coastal Kids - Salt & Sea</h4>
+                                <strong>$50.00</strong>
+                            </div>
                         </div>
                     </div>
-                </div>
-                
-                <div class="container row mx-2">
-                    <div class=" col-12 col-lg-4 card p-3" style="width: 18rem;">
-                    <img style="border-radius: .5rem;" src="assets/images/album-3-270.webp" class="card-img-top" alt="Colourful album cover">
-                    <div class="card-body">
-                        <h4 class="card-text">Elias Vance -Melancholy Dreams</h4>
-                        <strong>$100.00</strong>
+                    
+                    <div class="col container  mx-2">
+                        <div class=" col-12 col-lg-4 card p-3" style="width: 18rem;">
+                        <img style="border-radius: .5rem;" src="assets/images/album-3-270.webp" class="card-img-top" alt="Colourful album cover">
+                        <div class="card-body">
+                            <h4 class="card-text">Elias Vance -Melancholy Dreams</h4>
+                            <strong>$100.00</strong>
+                        </div>
+                        </div>
                     </div>
-                    </div>
+            
                 </div>
+            
                 
             </div>
+        </section> -->
+
+        <section class="bg-dark py-5">
+            <div id="carouselExampleFade" class="carousel slide carousel-fade">
+            <div class=" container-lg carousel-inner">
+                <div class="carousel-item active">
+                <div class=" cards-wrapper">
+                    <div class="col-md-12 col-lg-4 card p-3 mx-3 my-3" style="width: 18rem;">
+                    <a href=""><img src="assets/images/album-1-270.webp" class="card-img-top" alt="Album cover 1"></a>
+                    <div class="card-body">
+                        <h5 class="card-title">Neon Bloom - Euphoria</h5>
+                        <strong class="card-title">$20.00</strong>
+                    </div>
+                    </div>
+
+                    <div class="col-md-12 col-lg-4 d-none d-lg-block  card p-3 mx-3 my-3" style="width: 18rem;">
+                    <a href=""><img src="assets/images/album-2-270.webp" class="card-img-top" alt="Album cover 2"></a>
+                    <div class="card-body">
+                        <h5 class="card-title">Coastal Kids - Salt & Sea</h5>
+                        <strong class="card-title">$50.00</strong>
+                    </div>
+                    </div>
+
+                    <div class="col-md-12 card p-3 mx-3 my-3 d-none d-lg-block" style="width: 18rem;" display>
+                    <a href=""><img src="assets/images/album-3-270.webp" class="card-img-top" alt="Album cover 3"></a>
+                    <div class="card-body">
+                        <h5 class="card-title">Elias Vance -Melancholy Dreams</h5>
+                        <strong class="card-title">$100.00</strong>
+                    </div>
+                    </div>
+                </div>
+                </div>
+
+                <div class="carousel-item">
+                <div class="cards-wrapper">
+                    <div class="col-md-12 col-lg-4  card p-3 mx-3" style="width: 18rem;">
+                    <a href=""><img src="assets/images/album-4-270.webp" class="card-img-top" alt="Album cover 4"></a>
+                    <div class="card-body">
+                        <h5 class="card-title">Equinox -Aethel Ambient</h5>
+                        <strong class="card-title">$100.00</strong>
+                    </div>
+                    </div>
+
+                    <div class="col-md-12 col-lg-4 d-none d-lg-block card p-3 mx-3" style="width: 18rem;">
+                    <a href=""><img src="assets/images/album-5-270.webp" class="card-img-top" alt="Album cover 5"></a>
+                    <div class="card-body">
+                        <h5 class="card-title">The Willow Creek Band - Roots </h5>
+                        <strong class="card-title">$50.00</strong>
+                    </div>
+                    </div>
+
+                    <div class="col-md-12 col-lg-4 d-none d-lg-block card p-3 mx-3" style="width: 18rem;">
+                    <a href=""><img src="assets/images/album-6-270.webp" class="card-img-top" alt="Album cover 6"></a>
+                    <div class="card-body">
+                        <h5 class="card-title">The Great Divide - Ironbound</h5>
+                        <strong class="card-title">$20.00</strong>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev " type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+            </div>
+
         </section>
         
 

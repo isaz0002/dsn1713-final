@@ -1,14 +1,40 @@
-/*
-Source - https://stackoverflow.com/a/29734742
-Posted by Hashem Qolami
-Retrieved 2026-12-17, License - CC BY-SA 3.0
-*/
+:root{
+    --bs-primary:#EC6324;
+    --bs-primary-rgb: 236, 99, 36;
+    --bs-dark: #121212;
+    --bs-dark-rgb: 18, 18, 18;
+}
 
-/* .carousel-content {
-  position: absolute;
-  bottom: 10%;
-  top: 5%;
-  z-index: 20;
-  color: rgb(0, 0, 0);
-  text-shadow: 0 1px 2px rgba(0,0,0,.6);
-} */
+body {
+  font-family: "Manrope", sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "Alfa Slab One", serif;
+}
+
+.cards-wrapper{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.carousel-caption {
+    justify-content: center;
+}
+
+a{
+  text-decoration: none;  
+  color:#EC6324;
+  font-weight: 600;
+}
+
+.btn {
+    border-radius: 30px;
+    background-color: #EC6324;
+    color: white;
+    border: #EC6324;
+}
+
+.btn:hover{
+    background-color: #FFBE30;
+}
